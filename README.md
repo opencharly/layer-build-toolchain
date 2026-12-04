@@ -49,7 +49,7 @@ nasm --version
 - `charly.yml` — the candy manifest: the package list with per-distro sections,
   the `CCACHE_DISABLE` environment, an ordered `plan:` of build-time `check:`
   steps, and the embedded `skill:` entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
